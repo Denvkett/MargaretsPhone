@@ -1,32 +1,23 @@
 # MargaretsPhone
 
-A simple phone home screen for Margaret, 82, who wants to reach her family without worrying she'll press the wrong thing.
+A simple, working phone prototype for Margaret, 82, who wants to reach her family "without worrying I'll press the wrong thing."
 
-Open `index.html` in any browser (or on a phone) to try it.
+Open `index.html` in any browser. On a computer it shows inside a phone frame. On a phone it fills the screen.
 
-## The one task made easier: calling family
+## What it does
 
-From the home screen it takes just **two taps** to call: tap **Call Family**, then tap a face. A big confirmation screen ("Call Sarah? Yes / No, go back") catches accidental taps.
+- **Call:** Shows family members with their names, faces and relationships. She taps a name, confirms, and the call starts. "End call" is one large red button.
+- **Calendar:** Shows today's date in words, with today's plans, tomorrow's and the rest of the week. If an event involves a family member, it has a "Call" button.
+- **Messages:** Shows each message in large type. She can have it read aloud, call the sender back, or send a quick reply.
+- **Photos:** Shows a large grid of photos. She can view one full size, go to the previous or next photo, send it to a family member, or add a new photo.
 
-## Features
+## Designed to prevent mistakes
 
-| Need | What Margaret sees |
-|---|---|
-| Call family | The biggest tile on the home screen. Each family member has a coloured circle, a name and how they're related. |
-| See her calendar | Events grouped under Today / Tomorrow, with a **Read my day out loud** button |
-| Read messages | Large message cards with **Read out loud** and **Call back** buttons |
-| Share photos | Tap a picture, tap **Send to Family**, then confirm |
+- The home screen has four big buttons. Each one has an icon and a word, and its own colour.
+- Anything that calls or sends asks first, with a clear "Yes" and "No, go back."
+- The **Home** button is in the same place on every screen, and a labelled Back button appears when needed.
+- If she accidentally taps twice, the second tap is ignored so it doesn't land on the next screen.
+- She can switch between three text sizes. The prototype remembers her choice.
+- It uses Atkinson Hyperlegible, a font designed for low vision, with high-contrast colours. There is also a dark mode.
 
-## Design choices for Margaret
-
-- **Large text everywhere** (22–34 px) and high-contrast colours
-- **Icons always have words**, so she never has to guess what one means
-- **One colour per feature**: green for calls, purple for messages, orange for photos, blue for calendar
-- **Confirm before anything happens**: calls and photo sends ask first, and "No, go back" is just as big as "Yes"
-- **Protection against accidental taps**: taps made within half a second of a screen change are ignored
-- **A Home button at the bottom of every screen**, so she can always get back
-
-## Next steps
-
-- Let a family member edit contacts, events and photos
-- Connect to real calling (`tel:` links), messages and the photo library
+The names, messages, events and photos are sample content. Calls and sending are simulated.
