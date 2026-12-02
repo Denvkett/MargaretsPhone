@@ -1,27 +1,32 @@
 # MargaretsPhone
 
-A simplified phone home screen for Margaret (82), who wants to reach her family "without worrying I'll press the wrong thing."
+A simple phone home screen for Margaret, 82, who wants to reach her family without worrying she'll press the wrong thing.
 
-Open `index.html` in any browser. It's best viewed at phone width.
+Open `index.html` in any browser (or on a phone) to try it.
 
-## What it does
+## The one task made easier: calling family
 
-| Task | How it's made easier |
+From the home screen it takes just **two taps** to call: tap **Call Family**, then tap a face. A big confirmation screen ("Call Sarah? Yes / No, go back") catches accidental taps.
+
+## Features
+
+| Need | What Margaret sees |
 |---|---|
-| **Call family** | Big photo-style cards for Sarah, David, Emma and Tom. Each call asks "Call Sarah?" before dialling, and the call screen has one large **End call** button. |
-| **See her calendar** | A banner shows "Today is…" in plain words, events are grouped as *Today / Tomorrow / weekday*, and a **Read today aloud** button reads the day's plan. |
-| **Read messages** | New messages are marked with a red dot. A **Read it to me** button speaks the message, there are one-tap quick replies, and a **Call instead** shortcut. |
-| **Share photos** | A large photo grid. Tap a photo, then tap a family member, then confirm. |
-| **Easy to find** | Four colour-coded tiles with icons *and* words, a clear **⟵ Home** button on every screen, and an **A− / A+** text size control. |
+| Call family | The biggest tile on the home screen. Each family member has a coloured circle, a name and how they're related. |
+| See her calendar | Events grouped under Today / Tomorrow, with a **Read my day out loud** button |
+| Read messages | Large message cards with **Read out loud** and **Call back** buttons |
+| Share photos | Tap a picture, tap **Send to Family**, then confirm |
 
-## Design principles
+## Design choices for Margaret
 
-- **No accidental actions.** Anything that reaches another person (a call, a message or a photo) asks for confirmation first. The safe choice, "No, go back", gets focus by default.
-- **Large targets.** Every button is at least 56 px tall, and most are 72–104 px.
-- **Words beside icons.** No icon appears without a label.
-- **Large text by default.** Text starts at 22 px and can be adjusted.
-- **One job per screen.** There are no menus, swipes, long-presses or hidden gestures.
+- **Large text everywhere** (22–34 px) and high-contrast colours
+- **Icons always have words**, so she never has to guess what one means
+- **One colour per feature**: green for calls, purple for messages, orange for photos, blue for calendar
+- **Confirm before anything happens**: calls and photo sends ask first, and "No, go back" is just as big as "Yes"
+- **Protection against accidental taps**: taps made within half a second of a screen change are ignored
+- **A Home button at the bottom of every screen**, so she can always get back
 
-## Notes
+## Next steps
 
-This is a clickable prototype. Calls, sends and contacts are simulated, and the real dialling hook (`tel:`) is marked in the code.
+- Let a family member edit contacts, events and photos
+- Connect to real calling (`tel:` links), messages and the photo library
